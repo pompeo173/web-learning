@@ -17,10 +17,40 @@ const closeModalBtn = document.getElementById('close-modal');
 const openModalButtons = document.querySelectorAll('.open-modal');
 const serviceSelect = document.getElementById('service-select');
 const dateInput = document.getElementById('booking-date');
+const timeSelect = document.getElementById('booking-time');
+const datetimeFields = document.getElementById('datetime-fields');
+const certificateFields = document.getElementById('certificate-fields');
+const modalTitle = document.getElementById('modal-title');
+const modalSubtitle = document.getElementById('modal-subtitle');
+const submitBtn = document.getElementById('submit-btn');
 
 const today = new Date().toISOString().split('T')[0];
 dateInput.min = today;
 dateInput.value = today;
+
+function updateModalMode() {
+    const isCertificate = serviceSelect.value === 'Подарочный сертификат';
+
+    if (isCertificate) {
+        datetimeFields.style.display = 'none';
+        certificateFields.style.display = 'grid';
+        dateInput.required = false;
+        timeSelect.required = false;
+        modalTitle.textContent = 'Оформить сертификат';
+        modalSubtitle.textContent = 'Получатель сам выберет удобный день и запишется по сертификату в течение 3 месяцев.';
+        submitBtn.textContent = 'Заказать сертификат';
+    } else {
+        datetimeFields.style.display = 'grid';
+        certificateFields.style.display = 'none';
+        dateInput.required = true;
+        timeSelect.required = true;
+        modalTitle.textContent = 'Записаться на приём';
+        modalSubtitle.textContent = 'Выберите программу и удобное время — я свяжусь с вами для подтверждения.';
+        submitBtn.textContent = 'Подтвердить запись';
+    }
+}
+
+serviceSelect.addEventListener('change', updateModalMode);
 
 openModalButtons.forEach((button) => {
     button.addEventListener('click', () => {
@@ -28,6 +58,7 @@ openModalButtons.forEach((button) => {
         if (chosenService) {
             serviceSelect.value = chosenService;
         }
+        updateModalMode();
         modal.classList.add('open');
         modal.setAttribute('aria-hidden', 'false');
     });
@@ -62,27 +93,48 @@ bookingForm.addEventListener('submit', async (event) => {
     event.preventDefault();
 
     const service = serviceSelect.value;
-    const date = dateInput.value;
-    const time = document.getElementById('booking-time').value;
+    const isCertificate = service === 'Подарочный сертификат';
     const name = document.getElementById('client-name').value.trim();
     const contact = document.getElementById('client-contact').value.trim();
 
-    const message = [
-        '🌿 Новая запись на массаж (ANGELIKA • Киров)',
-        '',
-        '💆‍♀️ Услуга: ' + service,
-        '📅 Дата: ' + date,
-        '⏰ Время: ' + time,
-        '👤 Клиент: ' + name,
-        '📞 Контакт: ' + contact
-    ].join('\n');
+    let messageLines = [];
+
+    if (isCertificate) {
+        const certFormat = document.getElementById('cert-format').value;
+        const certValue = document.getElementById('cert-value').value.trim() || 'Не указан';
+        messageLines = [
+            '🎁 Заказ подарочного сертификата (ANGELIKA • Киров)',
+            '',
+            '📄 Формат: ' + certFormat,
+            '💳 Номинал / программа: ' + certValue,
+            '👤 Покупатель: ' + name,
+            '📞 Контакт: ' + contact
+        ];
+    } else {
+        const date = dateInput.value;
+        const time = timeSelect.value;
+        messageLines = [
+            '🌿 Новая запись на массаж (ANGELIKA • Киров)',
+            '',
+            '💆‍♀️ Услуга: ' + service,
+            '📅 Дата: ' + date,
+            '⏰ Время: ' + time,
+            '👤 Клиент: ' + name,
+            '📞 Контакт: ' + contact
+        ];
+    }
+
+    const message = messageLines.join('\n');
 
     if (TG_BOT_TOKEN === 'ВСТАВЬ_СЮДА_ТОКЕН_БОТА') {
-        bookingStatus.textContent = 'Запись принята! Подключите токен бота в script.js для мгновенной отправки в Telegram.';
+        bookingStatus.textContent = isCertificate
+            ? 'Заявка на сертификат принята! Подключите токен бота в script.js для отправки в Telegram.'
+            : 'Запись принята! Подключите токен бота в script.js для отправки в Telegram.';
         bookingStatus.className = 'form-status success';
         setTimeout(() => {
             bookingForm.reset();
             dateInput.value = today;
+            updateModalMode();
             bookingStatus.textContent = '';
             closeModal();
         }, 2500);
@@ -102,11 +154,14 @@ bookingForm.addEventListener('submit', async (event) => {
         });
 
         if (response.ok) {
-            bookingStatus.textContent = 'Заявка отправлена Анжелике! Скоро свяжемся с вами в Кирове для подтверждения.';
+            bookingStatus.textContent = isCertificate
+                ? 'Заявка на сертификат отправлена Анжелике! Скоро свяжемся с вами.'
+                : 'Заявка отправлена Анжелике! Скоро свяжемся с вами для подтверждения.';
             bookingStatus.className = 'form-status success';
             setTimeout(() => {
                 bookingForm.reset();
                 dateInput.value = today;
+                updateModalMode();
                 bookingStatus.textContent = '';
                 closeModal();
             }, 2500);
