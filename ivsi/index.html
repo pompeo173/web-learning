@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пекарня IVSI — Свежая выпечка и горячая шаурма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">IVSI <span>пекарня и гриль</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#shawarma">Шаурма и диннеры</a></li>
+                    <li><a href="#bakery">Выпечка</a></li>
+                    <li><a href="#addons">Допы и напитки</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#preorder">Заказать</a></li>
+                    <li><a href="#locations">Адреса</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+79990000000" class="header-phone">+7 (999) 000-00-00</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1>Горячая шаурма с гриля и свежая выпечка каждый день</h1>
+                <p>Готовим при вас из сочной курицы или свинины, свежих овощей и фирменных соусов. Всегда свежий хлеб и булочки из собственной печи.</p>
+                <div class="hero-buttons">
+                    <a href="#shawarma" class="btn btn-primary">Выбрать шаурму</a>
+                    <a href="#preorder" class="btn btn-outline">Заказать к приходу</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="shawarma" class="section">
+            <div class="container">
+                <h2 class="section-title">Шаурма и диннеры</h2>
+                <p class="section-subtitle">На выбор: нежная курица или сочная свинина</p>
+
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">Всё меню</button>
+                    <button type="button" class="filter-btn" data-filter="hit">Хиты</button>
+                    <button type="button" class="filter-btn" data-filter="hot">Острое</button>
+                    <button type="button" class="filter-btn" data-filter="big">Большие порции</button>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card" data-category="hot">
+                        <span class="badge badge-hot">Острая</span>
+                        <h3>Кавказская</h3>
+                        <p>Мясо на выбор (курица или свинина), свежие овощи, маринованный лук, зелень и острый фирменный соус в хрустящем лаваше.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Шаурма Кавказская">Заказать</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-category="hit">
+                        <span class="badge badge-hit">Хит</span>
+                        <h3>В сырном лаваше</h3>
+                        <p>Сочное мясо (курица или свинина), свежие огурцы и томаты, капуста и сливочно-чесночный соус в ароматном сырном лаваше.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Шаурма в сырном лаваше">Заказать</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-category="hit hot">
+                        <span class="badge badge-hot">Хит • Острая</span>
+                        <h3>Кавказская в сырном</h3>
+                        <p>Двойное удовольствие: пикантная кавказская начинка с острым соусом, завёрнутая в поджаренный сырный лаваш.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Шаурма Кавказская в сырном">Заказать</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-category="fresh">
+                        <span class="badge">Свежий хруст</span>
+                        <h3>Айсберг</h3>
+                        <p>Лёгкий и сочный вкус с хрустящими листьями салата Айсберг, свежими томатами, нежным соусом и мясом на выбор.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Шаурма Айсберг">Заказать</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-category="big">
+                        <span class="badge">Плотный перекус</span>
+                        <h3>Сытная</h3>
+                        <p>Увеличенная порция мяса, маринованные огурчики, свежие овощи и насыщенный соус.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Шаурма Сытная">Заказать</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-category="hit big">
+                        <span class="badge badge-hit">Максимум мяса</span>
+                        <h3>Шаурма XXL</h3>
+                        <p>Гигантская порция для тех, кто по-настоящему голоден. Двойное мясо, много соуса и свежих овощей в большом лаваше.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Шаурма XXL">Заказать</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-category="big">
+                        <span class="badge">На тарелке / в боксе</span>
+                        <h3>Диннер</h3>
+                        <p>Полноценный горячий обед: жареное мясо (курица или свинина), свежий салат, соус и тёплая булка.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Курица / Свинина</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Диннер">Заказать</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="bakery" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Свежая выпечка</h2>
+                <p class="section-subtitle">Выпекаем с самого утра</p>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Кокроки</h3>
+                        <p>С вишней, грушей, творогом.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Из печи</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Кокрок">Отложить</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Чебуреки</h3>
+                        <p>С мясом, ветчиной и сыром — идеально к перекусу.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Горячие</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Чебурек">Отложить</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Сладкие булочки</h3>
+                        <p>Глазированный пончик, сметанник — самое то к чаю.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">К чаю</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Сладкая булочка">Отложить</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Пиццы, ромашка и сосиска в тесте</h3>
+                        <p>Домашняя пицца, с грибами, ромашка, сосиска в тесте.</p>
+                        <div class="card-footer">
+                            <span class="meat-tag">Сытно</span>
+                            <a href="#preorder" class="btn btn-small add-to-order" data-item="Выпечка сытная">Отложить</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="addons" class="section">
+            <div class="container">
+                <h2 class="section-title">Добавки и напитки</h2>
+                <p class="section-subtitle">Сделайте шаурму ещё сытнее и возьмите напиток с собой</p>
+
+                <div class="addons-grid">
+                    <div class="addon-item">
+                        <div>
+                            <h4>Перец халапеньо</h4>
+                            <p>Для любителей поострее</p>
+                        </div>
+                        <a href="#preorder" class="btn btn-small add-to-order" data-item="+ Халапеньо">+</a>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h4>Дополнительный сыр</h4>
+                            <p>Тёртый сыр внутрь шаурмы</p>
+                        </div>
+                        <a href="#preorder" class="btn btn-small add-to-order" data-item="+ Доп. сыр">+</a>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h4>Маринованные огурчики</h4>
+                            <p>Хрустящая добавка</p>
+                        </div>
+                        <a href="#preorder" class="btn btn-small add-to-order" data-item="+ Маринованные огурцы">+</a>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h4>Зерновой кофе</h4>
+                            <p>Американо, капучино, латте</p>
+                        </div>
+                        <a href="#preorder" class="btn btn-small add-to-order" data-item="Кофе">+</a>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h4>Чай / Ягодный морс</h4>
+                            <p>Горячий чай или домашний морс</p>
+                        </div>
+                        <a href="#preorder" class="btn btn-small add-to-order" data-item="Чай / Морс">+</a>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h4>Холодные напитки</h4>
+                            <p>Газировка, соки, вода</p>
+                        </div>
+                        <a href="#preorder" class="btn btn-small add-to-order" data-item="Холодный напиток">+</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Почему выбирают IVSI</h2>
+                <ul class="features-list">
+                    <li><strong>Свежее мясо каждый день:</strong> маринуем сами, жарим на гриле до румяной корочки — на выбор курица или свинина.</li>
+                    <li><strong>Собственная печь:</strong> всегда горячая выпечка, свежий хлеб и тёплые булки к диннерам.</li>
+                    <li><strong>Быстрая выдача без очереди:</strong> позвоните или оставьте заказ на сайте — соберём ровно к вашему приходу.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="reviews" class="section">
+            <div class="container">
+                <h2 class="section-title">Отзывы наших гостей</h2>
+                <p class="section-subtitle">Нас рекомендуют друзьям и коллегам</p>
+
+                <div class="cards-grid">
+                    <blockquote class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>«Кавказская в сырном лаваше со свининой — просто пушка! Мяса не жалеют, соус не течёт, лаваш хрустящий. Теперь в обед ходим только сюда.»</p>
+                        <cite>— Дмитрий К.</cite>
+                    </blockquote>
+
+                    <blockquote class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>«Очень вкусные кокроки с вишней и сметанник, всегда свежие, будто только из печи. Удобно, что можно заранее написать и забрать без ожидания.»</p>
+                        <cite>— Елена М.</cite>
+                    </blockquote>
+
+                    <blockquote class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>«Брал диннер с курицей — наелся до вечера. Порция большая, булка тёплая, овощи свежие. Ребята работают быстро и вежливо.»</p>
+                        <cite>— Артём В.</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="preorder" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Предзаказ без очереди</h2>
+                <p class="section-subtitle">Укажите, какую шаурму (с курицей или свининой) и выпечку приготовить к вашему приходу.</p>
+
+                <form action="#" class="order-form" id="order-form">
+                    <div class="form-group">
+                        <label for="client-name">Ваше имя:</label>
+                        <input type="text" id="client-name" name="name" placeholder="Алексей" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="client-phone">Телефон для связи:</label>
+                        <input type="tel" id="client-phone" name="phone" placeholder="+7 (999) 123-45-67" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pickup-point">Где заберёте заказ:</label>
+                        <select id="pickup-point" name="point">
+                            <option value="Точка №1">Точка №1 (укажите ваш адрес)</option>
+                            <option value="Точка №2">Точка №2 (укажите ваш адрес)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-details">Ваш заказ и время самовывоза:</label>
+                        <textarea id="order-details" name="order" rows="4" placeholder="Например: Кавказская в сырном со свининой, Айсберг с курицей и 2 кокрока с вишней к 13:15" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Отправить заказ</button>
+                    <p class="form-status" id="form-status"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="locations" class="section">
+            <div class="container">
+                <h2 class="section-title">Ждём вас в IVSI</h2>
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Пекарня IVSI</h3>
+                        <p>Ваш точный адрес</p>
+                        <p><strong>Ежедневно с 08:00 до 21:00</strong></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Пекарня IVSI. Свежая выпечка и горячая шаурма.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
