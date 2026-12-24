@@ -263,7 +263,7 @@
                     <div class="cert-info">
                         <span class="eyebrow">Идея для подарка в Кирове</span>
                         <h2>Подарочные сертификаты на заботу о близких</h2>
-                        <p>Подарите часы тишины и восстановления. Оформим стильный бумажный сертификат в конверте или электронный вариант за 5 минут — на любую сумму или конкретную программу.</p>
+                        <p>Подарите часы тишины и восстановления. Оформим стильный бумажный сертификат в конверте или электронный вариант за 5 минут — получатель сам выберет удобный день и время в течение 3 месяцев.</p>
                         <button type="button" class="btn btn-accent open-modal" data-service="Подарочный сертификат">Оформить сертификат</button>
                     </div>
 
@@ -346,13 +346,13 @@
     <div class="modal-overlay" id="booking-modal" aria-hidden="true">
         <div class="modal-window glass-panel">
             <button type="button" class="modal-close" id="close-modal" aria-label="Закрыть">&times;</button>
-            <span class="eyebrow">Онлайн-запись • г. Киров</span>
-            <h3>Записаться на приём</h3>
-            <p class="modal-subtitle">Выберите программу и удобное время — я свяжусь с вами для подтверждения.</p>
+            <span class="eyebrow" id="modal-eyebrow">Онлайн-запись • г. Киров</span>
+            <h3 id="modal-title">Записаться на приём</h3>
+            <p class="modal-subtitle" id="modal-subtitle">Выберите программу и удобное время — я свяжусь с вами для подтверждения.</p>
 
             <form id="booking-form" class="booking-form">
                 <div class="form-group">
-                    <label for="service-select">Услуга или программа:</label>
+                    <label for="service-select">Услуга или сертификат:</label>
                     <select id="service-select" name="service" required>
                         <optgroup label="Общий и комплексные массажи">
                             <option value="Общий массаж (60 мин) — 1 500 ₽">Общий массаж (60 мин) — 1 500 ₽</option>
@@ -375,13 +375,13 @@
                             <option value="Антицеллюлитный: живот — 600 ₽">Антицеллюлитный: живот — 600 ₽</option>
                             <option value="Антицеллюлитный: руки — 600 ₽">Антицеллюлитный: руки — 600 ₽</option>
                         </optgroup>
-                        <optgroup label="Дополнительно">
-                            <option value="Подарочный сертификат">Подарочный сертификат</option>
+                        <optgroup label="Подарок">
+                            <option value="Подарочный сертификат">Подарочный сертификат (срок действия 3 месяца)</option>
                         </optgroup>
                     </select>
                 </div>
 
-                <div class="form-row">
+                <div class="form-row" id="datetime-fields">
                     <div class="form-group">
                         <label for="booking-date">Желаемая дата:</label>
                         <input type="date" id="booking-date" name="date" required>
@@ -390,6 +390,9 @@
                     <div class="form-group">
                         <label for="booking-time">Удобное время:</label>
                         <select id="booking-time" name="time" required>
+                            <option value="Утро (09:00 – 12:00)">Утро (09:00 – 12:00)</option>
+                            <option value="День (12:00 – 16:00)" selected>День (12:00 – 16:00)</option>
+                            <option value="Вечер (16:00 – 20:00)">Вечер (16:00 – 20:00)</option>
                             <option value="10:00">10:00</option>
                             <option value="12:00">12:00</option>
                             <option value="14:00">14:00</option>
@@ -400,17 +403,32 @@
                     </div>
                 </div>
 
+                <div class="form-row" id="certificate-fields" style="display: none;">
+                    <div class="form-group">
+                        <label for="cert-format">Формат сертификата:</label>
+                        <select id="cert-format" name="cert_format">
+                            <option value="Бумажный в конверте (Киров)">Бумажный в конверте</option>
+                            <option value="Электронный (в мессенджер)">Электронный в мессенджер</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cert-value">Номинал или программа:</label>
+                        <input type="text" id="cert-value" name="cert_value" placeholder="Напр. 1 500 ₽ или Общий 90 мин">
+                    </div>
+                </div>
+
                 <div class="form-group">
                     <label for="client-name">Ваше имя:</label>
                     <input type="text" id="client-name" name="name" placeholder="Екатерина" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="client-contact">Телефон, ВК или Telegram:</label>
+                    <label for="client-contact">Телефон или Telegram:</label>
                     <input type="text" id="client-contact" name="contact" placeholder="+7 (999) 123-45-67 или @username" required>
                 </div>
 
-                <button type="submit" class="btn btn-accent btn-full">Подтвердить запись</button>
+                <button type="submit" class="btn btn-accent btn-full" id="submit-btn">Подтвердить запись</button>
                 <p class="form-status" id="booking-status"></p>
             </form>
         </div>
