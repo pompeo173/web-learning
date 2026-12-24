@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANGELIKA — Студия массажа и эстетики тела в Кирове</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">ANGELIKA <span>массаж в Кирове</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#services">Услуги и цены</a></li>
+                    <li><a href="#certificates">Сертификаты</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button type="button" class="btn btn-glass open-modal" data-service="Общий массаж (60 мин) — 1 500 ₽">Записаться</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-card glass-panel">
+                    <span class="eyebrow">Персональный кабинет в Кирове</span>
+                    <h1>Искусство прикосновений для лёгкости тела и сияния лица</h1>
+                    <p>Меня зовут Анжелика. Принимаю в уютном кабинете в Кирове: помогаю снять хронические зажимы в спине и шее, скорректировать силуэт и вернуть коже лица свежесть в атмосфере полного спокойствия.</p>
+                    <div class="hero-actions">
+                        <button type="button" class="btn btn-accent open-modal" data-service="Общий массаж (60 мин) — 1 500 ₽">Записаться на сеанс</button>
+                        <a href="#services" class="btn btn-glass">Смотреть прайс</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature-pill">Индивидуальная проработка зон</div>
+                        <div class="feature-pill">Премиальные масла и одноразовые материалы</div>
+                        <div class="feature-pill">Уютный кабинет в г. Киров</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Программы и стоимость</h2>
+                    <p>Выберите направление, а удобное время мы подберём при записи</p>
+                </div>
+
+                <div class="tabs-bar">
+                    <button type="button" class="tab-btn active" data-tab="complex">Общий и комплексы</button>
+                    <button type="button" class="tab-btn" data-tab="zones">Отдельные зоны и лицо</button>
+                    <button type="button" class="tab-btn" data-tab="anticellulite">Антицеллюлитный</button>
+                </div>
+
+                <div class="tab-content active" id="tab-complex">
+                    <div class="services-grid">
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">60 минут</span>
+                                <h3>Общий массаж тела</h3>
+                                <p>Глубокая проработка всего тела от стоп до шейно-воротниковой зоны. Снимает усталость и восстанавливает тонус мышц.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 500 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Общий массаж (60 мин) — 1 500 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel featured">
+                            <div>
+                                <span class="duration-tag">90 минут • Максимум релакса</span>
+                                <h3>Общий массаж тела</h3>
+                                <p>Расширенный сеанс с акцентом на проблемные зажимы. Полная перезагрузка нервной системы и глубокое расслабление.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 700 ₽</span>
+                                <button type="button" class="btn btn-accent btn-sm open-modal" data-service="Общий массаж (90 мин) — 1 700 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Комплекс</span>
+                                <h3>Спина + ШВЗ</h3>
+                                <p>Прицельная работа с грудным, поясничным отделом и шейно-воротниковой зоной. Идеально при сидячей работе.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 100 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Комплекс: Спина + ШВЗ — 1 100 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Комплекс</span>
+                                <h3>Спина + ШВЗ + руки</h3>
+                                <p>Снятие напряжения со спины, шеи и плечевого пояса с глубокой проработкой мышц рук и кистей.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 200 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Комплекс: Спина + ШВЗ + руки — 1 200 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Комплекс</span>
+                                <h3>Спина + ШВЗ + ноги</h3>
+                                <p>Восстановление опорно-двигательного аппарата: убираем тяжесть в ногах и зажимы вдоль позвоночника.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 400 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Комплекс: Спина + ШВЗ + ноги — 1 400 ₽">Записаться</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-zones">
+                    <div class="services-grid">
+                        <article class="service-card glass-panel featured">
+                            <div>
+                                <span class="duration-tag">Эстетика и лифтинг</span>
+                                <h3>Массаж лица</h3>
+                                <p>Деликатная проработка мышц лица, снятие отёчности, улучшение овала и естественное здоровое сияние кожи.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 000 ₽</span>
+                                <button type="button" class="btn btn-accent btn-sm open-modal" data-service="Массаж лица — 1 000 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Отдельная зона</span>
+                                <h3>Массаж ног</h3>
+                                <p>Лимфодренажный и расслабляющий эффект от стоп до бёдер. Возвращает лёгкость походке после активного дня.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">900 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Массаж ног — 900 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Отдельная зона</span>
+                                <h3>Массаж спины</h3>
+                                <p>Проработка глубоких мышц спины и поясницы, устранение спазмов и скованности движений.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">800 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Массаж спины — 800 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Отдельная зона</span>
+                                <h3>Массаж рук</h3>
+                                <p>Снятие усталости и напряжения с плеч, предплечий и кистей рук.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">600 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Массаж рук — 600 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Экспресс-помощь</span>
+                                <h3>Шейно-воротниковая зона</h3>
+                                <p>Улучшение кровообращения, снятие головных болей напряжения и зажимов в шее.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">500 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Массаж ШВЗ — 500 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Релакс</span>
+                                <h3>Массаж головы</h3>
+                                <p>Мягкая техника для глубокого расслабления, снятия стресса и улучшения качества сна.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">500 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Массаж головы — 500 ₽">Записаться</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-anticellulite">
+                    <div class="services-grid">
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Коррекция силуэта</span>
+                                <h3>Антицеллюлитный: ноги</h3>
+                                <p>Интенсивная проработка бёдер и ягодиц для повышения упругости кожи, лимфодренажа и уменьшения объёмов.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">1 000 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Антицеллюлитный: ноги — 1 000 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Коррекция силуэта</span>
+                                <h3>Антицеллюлитный: спина + бока</h3>
+                                <p>Моделирование линии талии, работа с локальными отложениями и улучшение микроциркуляции тканей.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">900 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Антицеллюлитный: спина + бока — 900 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Коррекция силуэта</span>
+                                <h3>Антицеллюлитный: живот</h3>
+                                <p>Деликатная и эффективная проработка зоны живота для повышения тонуса кожи и контуров фигуры.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">600 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Антицеллюлитный: живот — 600 ₽">Записаться</button>
+                            </div>
+                        </article>
+
+                        <article class="service-card glass-panel">
+                            <div>
+                                <span class="duration-tag">Коррекция силуэта</span>
+                                <h3>Антицеллюлитный: руки</h3>
+                                <p>Подтяжка внутренней и задней поверхности рук, улучшение рельефа и эластичности кожи.</p>
+                            </div>
+                            <div class="service-footer">
+                                <span class="price">600 ₽</span>
+                                <button type="button" class="btn btn-glass btn-sm open-modal" data-service="Антицеллюлитный: руки — 600 ₽">Записаться</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificates" class="section">
+            <div class="container">
+                <div class="cert-layout glass-panel">
+                    <div class="cert-info">
+                        <span class="eyebrow">Идея для подарка в Кирове</span>
+                        <h2>Подарочные сертификаты на заботу о близких</h2>
+                        <p>Подарите часы тишины и восстановления. Оформим стильный бумажный сертификат в конверте или электронный вариант за 5 минут — на любую сумму или конкретную программу.</p>
+                        <button type="button" class="btn btn-accent open-modal" data-service="Подарочный сертификат">Оформить сертификат</button>
+                    </div>
+
+                    <div class="cert-visual">
+                        <div class="cert-card">
+                            <div class="cert-top">
+                                <span>GIFT CERTIFICATE</span>
+                                <span>ANGELIKA • КИРОВ</span>
+                            </div>
+                            <div class="cert-middle">
+                                <p>Подарочный сертификат</p>
+                                <h3>Время для себя</h3>
+                            </div>
+                            <div class="cert-bottom">
+                                <span>На любую услугу или номинал</span>
+                                <span>Срок действия — 3 месяца</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Отзывы клиентов</h2>
+                    <p>Впечатления тех, кто уже доверил своё тело</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <blockquote class="review-card glass-panel">
+                        <div class="review-stars">★★★★★</div>
+                        <p>«Брала общий массаж на 90 минут — это лучшее, что случалось со мной за последние полгода. У Анжелики очень чуткие и сильные руки, ушла тяжесть между лопатками.»</p>
+                        <cite>— Екатерина С., Киров</cite>
+                    </blockquote>
+
+                    <blockquote class="review-card glass-panel">
+                        <div class="review-stars">★★★★★</div>
+                        <p>«Хожу курсом на массаж лица и спину + ШВЗ. Лицо заметно подтянулось, ушли утренние отёки, а в кабинете невероятно уютно и спокойно. Однозначно рекомендую!»</p>
+                        <cite>— Марина Л., Киров</cite>
+                    </blockquote>
+
+                    <blockquote class="review-card glass-panel">
+                        <div class="review-stars">★★★★★</div>
+                        <p>«Покупала маме подарочный сертификат, а потом и сама записалась на антицеллюлитный комплекс. Всё очень деликатно, чисто и с душой.»</p>
+                        <cite>— Ольга Т., Киров</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <div class="container">
+                <div class="contact-box glass-panel">
+                    <div>
+                        <span class="eyebrow">Жду вас на сеанс</span>
+                        <h2>Запись к Анжелике в Кирове</h2>
+                        <p>Приём ведётся строго по предварительной записи в городе Киров, чтобы каждый сеанс проходил без спешки и ожидания.</p>
+                        <div class="contact-details">
+                            <p><strong>Город:</strong> г. Киров (точный адрес кабинета отправляю при подтверждении записи)</p>
+                            <p><strong>График работы:</strong> Ежедневно с 09:00 до 21:00</p>
+                            <p><strong>Телефон / мессенджеры:</strong> <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-cta">
+                        <button type="button" class="btn btn-accent open-modal" data-service="Общий массаж (60 мин) — 1 500 ₽">Выбрать время и услугу</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ANGELIKA — Кабинет массажа и эстетики тела, г. Киров.</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="booking-modal" aria-hidden="true">
+        <div class="modal-window glass-panel">
+            <button type="button" class="modal-close" id="close-modal" aria-label="Закрыть">&times;</button>
+            <span class="eyebrow">Онлайн-запись • г. Киров</span>
+            <h3>Записаться на приём</h3>
+            <p class="modal-subtitle">Выберите программу и удобное время — я свяжусь с вами для подтверждения.</p>
+
+            <form id="booking-form" class="booking-form">
+                <div class="form-group">
+                    <label for="service-select">Услуга или программа:</label>
+                    <select id="service-select" name="service" required>
+                        <optgroup label="Общий и комплексные массажи">
+                            <option value="Общий массаж (60 мин) — 1 500 ₽">Общий массаж (60 мин) — 1 500 ₽</option>
+                            <option value="Общий массаж (90 мин) — 1 700 ₽">Общий массаж (90 мин) — 1 700 ₽</option>
+                            <option value="Комплекс: Спина + ШВЗ — 1 100 ₽">Спина + ШВЗ — 1 100 ₽</option>
+                            <option value="Комплекс: Спина + ШВЗ + руки — 1 200 ₽">Спина + ШВЗ + руки — 1 200 ₽</option>
+                            <option value="Комплекс: Спина + ШВЗ + ноги — 1 400 ₽">Спина + ШВЗ + ноги — 1 400 ₽</option>
+                        </optgroup>
+                        <optgroup label="Отдельные зоны и лицо">
+                            <option value="Массаж лица — 1 000 ₽">Массаж лица — 1 000 ₽</option>
+                            <option value="Массаж ног — 900 ₽">Массаж ног — 900 ₽</option>
+                            <option value="Массаж спины — 800 ₽">Массаж спины — 800 ₽</option>
+                            <option value="Массаж рук — 600 ₽">Массаж рук — 600 ₽</option>
+                            <option value="Массаж ШВЗ — 500 ₽">ШВЗ — 500 ₽</option>
+                            <option value="Массаж головы — 500 ₽">Массаж головы — 500 ₽</option>
+                        </optgroup>
+                        <optgroup label="Антицеллюлитный массаж">
+                            <option value="Антицеллюлитный: ноги — 1 000 ₽">Антицеллюлитный: ноги — 1 000 ₽</option>
+                            <option value="Антицеллюлитный: спина + бока — 900 ₽">Антицеллюлитный: спина + бока — 900 ₽</option>
+                            <option value="Антицеллюлитный: живот — 600 ₽">Антицеллюлитный: живот — 600 ₽</option>
+                            <option value="Антицеллюлитный: руки — 600 ₽">Антицеллюлитный: руки — 600 ₽</option>
+                        </optgroup>
+                        <optgroup label="Дополнительно">
+                            <option value="Подарочный сертификат">Подарочный сертификат</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="booking-date">Желаемая дата:</label>
+                        <input type="date" id="booking-date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-time">Удобное время:</label>
+                        <select id="booking-time" name="time" required>
+                            <option value="10:00">10:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:30">19:30</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="client-name">Ваше имя:</label>
+                    <input type="text" id="client-name" name="name" placeholder="Екатерина" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="client-contact">Телефон, ВК или Telegram:</label>
+                    <input type="text" id="client-contact" name="contact" placeholder="+7 (999) 123-45-67 или @username" required>
+                </div>
+
+                <button type="submit" class="btn btn-accent btn-full">Подтвердить запись</button>
+                <p class="form-status" id="booking-status"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
